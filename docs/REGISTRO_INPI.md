@@ -47,7 +47,6 @@ Para o INPI, você deve gerar um código **SHA-256** do código-fonte compactado
 - **Autores**: 
     - Jefferson Carvalho Dantas (Desenvolvimento Core & DevOps)
     - Débora Kallyne Pinheiro (Requisitos & Fluxos)
-    - Carlos Andre de Santana (Infraestrutura & QA)
 - **Licença Base**: GNU GPL v3 (Software Livre com proteção de autoria).
 
 ---

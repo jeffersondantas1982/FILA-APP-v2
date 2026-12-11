@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Se você utilizar ou adaptar o FILA-APP em sua unidade de saúde ou pesquisa acadêmica, por favor cite este software conforme abaixo."
+title: "FILA-APP: Sistema Aberto de Gerenciamento de Filas de Atendimento para Unidades de Saúde (SUS)"
+type: software
+version: "2.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/jeffersondantas1982/FILA-APP-v2"
+url: "https://github.com/jeffersondantas1982/FILA-APP-v2"
+abstract: >-
+  Sistema web de código aberto para gerenciamento de filas de atendimento em tempo real,
+  projetado para hospitais, ambulatórios, policlínicas e unidades de saúde do Sistema Único
+  de Saúde (SUS). Desenvolvido em Node.js, Express, MySQL e Socket.IO, oferece totem de
+  autoatendimento, recepção, painel do operador, painel público de TV com chamada por voz
+  (TTS), dashboard gerencial, relatórios em CSV e controle granular de privacidade por setor
+  (ocultação de nome do paciente em conformidade com a LGPD). Produto tecnológico desenvolvido
+  como requisito obrigatório apresentado à Universidade Federal do Maranhão (UFMA) para
+  obtenção do título de Especialista em Saúde Digital no SUS.
+keywords:
+  - "gerenciamento de filas"
+  - "SUS"
+  - "saúde digital"
+  - "saúde pública"
+  - "LGPD"
+  - "software livre"
+  - "Node.js"
+  - "Socket.IO"
+  - "tecnologia em saúde"
+  - "UFMA"
+authors:
+  - family-names: "Dantas"
+    given-names: "Jefferson Carvalho"
+    orcid: "https://orcid.org/0000-0002-1446-3896"
+    affiliation: "Universidade Federal do Maranhão (UFMA)"

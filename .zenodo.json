@@ -1,0 +1,28 @@
+{
+  "title": "FILA-APP: Sistema Aberto de Gerenciamento de Filas de Atendimento para Unidades de Saúde (SUS)",
+  "upload_type": "software",
+  "description": "<p>O <strong>FILA-APP (v2.0)</strong> é um sistema web de código aberto para gerenciamento de filas de atendimento em tempo real, voltado a hospitais, ambulatórios, policlínicas e demais unidades do Sistema Único de Saúde (SUS).</p><p>Construído com Node.js, Express, MySQL e Socket.IO para operação em rede local sem custos de licenciamento ou nuvem, inclui módulos de Totem de Autoatendimento, Recepção, Painel do Operador, Painel TV público com chamada por voz (TTS), Dashboard gerencial em tempo real, exportação de relatórios em CSV e controle configurável de exibição/ocultação do nome do paciente por setor, assegurando conformidade com a Lei Geral de Proteção de Dados (LGPD).</p><p><em>Projeto desenvolvido como requisito obrigatório apresentado à Universidade Federal do Maranhão (UFMA) para obtenção do título de Especialista em Saúde Digital no SUS.</em></p>",
+  "creators": [
+    {
+      "name": "Dantas, Jefferson Carvalho",
+      "affiliation": "Universidade Federal do Maranhão (UFMA)",
+      "orcid": "0000-0002-1446-3896"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "por",
+  "version": "2.0.0",
+  "keywords": [
+    "Sistema Único de Saúde (SUS)",
+    "Saúde Digital",
+    "Gerenciamento de Filas",
+    "Saúde Pública",
+    "LGPD",
+    "Software Livre",
+    "Tecnologia em Saúde",
+    "UFMA",
+    "Node.js",
+    "Queue Management System"
+  ]
+}

@@ -36,17 +36,12 @@ O sistema foi construído sobre uma base tecnológica robusta e moderna:
 
 ## 👥 Créditos de Desenvolvimento
 
-Este projeto é fruto do talento e dedicação dos profissionais:
+Este projeto foi desenvolvido por:
 
 - **Jefferson Carvalho Dantas**
   - *Analista de Sistemas*
   - Responsável pela arquitetura, desenvolvimento backend e lógica de negócios.
   - [LinkedIn](https://www.linkedin.com/in/jeffersondantas/)
-
-- **Carlos André de Santana**
-  - *Quality Assurance (QA)*
-  - Responsável pela garantia de qualidade, testes e validação de fluxos.
-  - [LinkedIn](https://www.linkedin.com/in/carlosandre81/)
 
 ---
 
