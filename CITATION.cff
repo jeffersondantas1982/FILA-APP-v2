@@ -3,6 +3,7 @@ message: "Se você utilizar ou adaptar o FILA-APP em sua unidade de saúde ou pe
 title: "FILA-APP: Sistema Aberto de Gerenciamento de Filas de Atendimento para Unidades de Saúde (SUS)"
 type: software
 version: "2.0.0"
+doi: "10.5281/zenodo.25093433"
 date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/jeffersondantas1982/FILA-APP-v2"

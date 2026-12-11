@@ -4,9 +4,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-16%2B-339933.svg)
 ![MySQL](https://img.shields.io/badge/MySQL-5.7%2B%20%7C%208.0%2B-4479A1.svg)
 ![SUS](https://img.shields.io/badge/Foco-Unidades%20do%20SUS-009739.svg)
-<!-- Após vincular a release v2.0 ao Zenodo, substitua XXXXXXX pelo número do seu DOI e descomente a linha abaixo:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25093433.svg)](https://doi.org/10.5281/zenodo.25093433)
 
 O **FILA-APP** é um sistema web **gratuito e de código aberto** para gerenciamento de filas de atendimento em tempo real, desenvolvido para **hospitais, ambulatórios, policlínicas, UBSs, UPAs e serviços especializados (SAE/CTA) do Sistema Único de Saúde (SUS)**.
 
@@ -166,7 +164,7 @@ Para acessar a partir de outros computadores, tablets ou da TV da unidade, subst
 Se você utilizar o **FILA-APP** em sua unidade de saúde, projeto de extensão, TCC, dissertação ou artigo científico, utilize a referência abaixo (também disponível no botão **"Cite this repository"** do GitHub via [`CITATION.cff`](CITATION.cff)):
 
 ### Padrão ABNT (NBR 6023:2018)
-> DANTAS, Jefferson Carvalho. **FILA-APP**: Sistema Aberto de Gerenciamento de Filas de Atendimento para Unidades de Saúde (SUS). Versão 2.0. São Luís: Universidade Federal do Maranhão (UFMA); Zenodo, 2026. Software. Disponível em: https://github.com/jeffersondantas1982/FILA-APP-v2. DOI: `https://doi.org/10.5281/zenodo.XXXXXXX` *(substituir após emissão do DOI no Zenodo)*.
+> DANTAS, Jefferson Carvalho. **FILA-APP**: Sistema Aberto de Gerenciamento de Filas de Atendimento para Unidades de Saúde (SUS). Versão 2.0. São Luís: Universidade Federal do Maranhão (UFMA); Zenodo, 2026. Software. DOI: https://doi.org/10.5281/zenodo.25093433. Disponível em: https://github.com/jeffersondantas1982/FILA-APP-v2.
 
 ### BibTeX
 ```bibtex
@@ -177,7 +175,7 @@ Se você utilizar o **FILA-APP** em sua unidade de saúde, projeto de extensão,
   year         = {2026},
   publisher    = {Zenodo},
   url          = {https://github.com/jeffersondantas1982/FILA-APP-v2},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25093433}
 }
 ```
 
